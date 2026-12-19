@@ -1,10 +1,5 @@
 <div align="center">
-<h1>
-  <a href="https://lurkology.com/">
-    <img src="./logo.svg" alt="Lurkology" width="24" height="24" align="absmiddle" />
-  </a>
-  Lurkology
-</h1>
+[![Lurkology](./logo.svg)](https://lurkology.com/)
 
 # Lurkology.
 
