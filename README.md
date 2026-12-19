@@ -1,6 +1,10 @@
 <div align="center">
-
-<img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23a970ff'/%3E%3Cpath d='M14 40l10-12 8 8 14-18' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" width="64" height="64" alt="Lurkology logo" />
+<h1>
+  <a href="https://lurkology.com/">
+    <img src="./logo.svg" alt="Lurkology" width="24" height="24" align="absmiddle" />
+  </a>
+  Lurkology
+</h1>
 
 # Lurkology.
 
