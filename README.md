@@ -1,7 +1,9 @@
 <div align="center">
+  
 <a href="https://lurkology.com/">
   <img src="docs/logo.svg" alt="Lurkology logo" width="80" />
 </a>
+  
 # Lurkology
 
 **Live Twitch & Kick stats, schedules, stream timelines, and blazing-fast searchable chat logs — powered by zero-dependency Node.js.**
