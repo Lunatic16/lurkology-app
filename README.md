@@ -1,5 +1,5 @@
 <div align="center">
-[![Lurkology](./logo.svg)](https://lurkology.com/)
+
 
 # Lurkology.
 
