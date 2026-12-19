@@ -1,0 +1,19 @@
+services:
+  lurkology:
+    build: .
+    image: lurkology-app:latest
+    container_name: lurkology
+    init: true
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3000}:${PORT:-3000}"
+    environment:
+      NODE_ENV: production
+      PORT: ${PORT:-3000}
+      LURK_API: ${LURK_API:-https://api.lurkology.com}
+      LURK_LOGS: ${LURK_LOGS:-https://bestlogs.lurkology.com}
+    volumes:
+      - lurk-logs-cache:/tmp/lurk-logs-cache
+
+volumes:
+  lurk-logs-cache:

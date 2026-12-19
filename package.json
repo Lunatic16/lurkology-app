@@ -1,0 +1,13 @@
+{
+  "name": "lurkology-app",
+  "version": "1.0.0",
+  "description": "Lurkology-style Twitch/Kick stats webapp (zero-dependency Node.js)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
